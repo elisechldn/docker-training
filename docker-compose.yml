@@ -1,0 +1,12 @@
+services: 
+  server:
+    container_name: docker-training_server
+    image: eclipse-temurin:21-jdk
+    ports:
+      - "8080:8080"
+    
+  application:
+    container_name: docker-training_app
+    image: node:24-alpine
+    ports:
+      - "4200:4200"
